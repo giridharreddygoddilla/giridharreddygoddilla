@@ -1,0 +1,31 @@
+name: Refresh technology chart
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  push:
+    branches: [main]
+permissions:
+  contents: write
+concurrency:
+  group: technology-chart
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scan public projects
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if test -f scripts/technology.py; then python3 scripts/technology.py; fi
+      - name: Publish changes
+        run: |
+          git add README.md assets/technology-usage.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh project technology breakdown'
+          git push
