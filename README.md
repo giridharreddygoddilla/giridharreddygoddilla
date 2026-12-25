@@ -64,7 +64,7 @@ Across 3,900 purchase records, **27.56%** (958 of 3,476) of customers with more 
 
 ## Technology across my projects
 
-![Technology usage across 24 public projects](https://raw.githubusercontent.com/giridharreddygoddilla/giridharreddygoddilla/main/assets/technology-usage.svg?v=7300f68b64e3e8e10fb0)
+![Technology usage across 24 public projects](https://raw.githubusercontent.com/giridharreddygoddilla/giridharreddygoddilla/main/assets/technology-usage.svg?v=c14f6b5be98d7aebb815)
 
 **24 projects** · 39 tools and methods · Updated 25 Dec 2026 UTC · [Refresh history](https://github.com/giridharreddygoddilla/giridharreddygoddilla/actions/workflows/technology.yml)
 
