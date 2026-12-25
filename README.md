@@ -54,9 +54,9 @@ Across 3,900 purchase records, **27.56%** of customers with more than five previ
 
 ## Technology across my projects
 
-![Technology usage across 24 public projects](https://raw.githubusercontent.com/giridharreddygoddilla/giridharreddygoddilla/main/assets/technology-usage.svg?v=03d9a71d5803b9d37929)
+![Technology usage across 24 public projects](https://raw.githubusercontent.com/giridharreddygoddilla/giridharreddygoddilla/main/assets/technology-usage.svg?v=9c080e604c6e16b2770f)
 
-**24 projects** · 38 tools and methods · Last scan 25 Dec 2026 UTC · [Refresh history](https://github.com/giridharreddygoddilla/giridharreddygoddilla/actions/workflows/technology.yml)
+**24 projects** · 39 tools and methods · Last scan 25 Dec 2026 UTC · [Refresh history](https://github.com/giridharreddygoddilla/giridharreddygoddilla/actions/workflows/technology.yml)
 
 <details>
 <summary>See percentages and supporting repositories</summary>
@@ -81,6 +81,7 @@ Each tool counts once per project. Percentages overlap and measure project cover
 | Deep learning | 3/24 | 12.5% | [Generative-Modelling-Case-Study](https://github.com/giridharreddygoddilla/Generative-Modelling-Case-Study) · [Multimodal-IMDB-Analysis-with-Keras](https://github.com/giridharreddygoddilla/Multimodal-IMDB-Analysis-with-Keras) · [Time-Series-Modelling-Case-Study](https://github.com/giridharreddygoddilla/Time-Series-Modelling-Case-Study) |
 | Power BI | 3/24 | 12.5% | [Customer-Shopping-Behaviour-Analysis](https://github.com/giridharreddygoddilla/Customer-Shopping-Behaviour-Analysis) · [NewYork-Uber-Data-Analysis](https://github.com/giridharreddygoddilla/NewYork-Uber-Data-Analysis) · [Vendor-Performance-Analysis](https://github.com/giridharreddygoddilla/Vendor-Performance-Analysis) |
 | SQLite | 3/24 | 12.5% | [Enterprise-Financial-Analytics](https://github.com/giridharreddygoddilla/Enterprise-Financial-Analytics) · [University-Database-Design-and-Implementation-Using-SQLite](https://github.com/giridharreddygoddilla/University-Database-Design-and-Implementation-Using-SQLite) · [Vendor-Performance-Analysis](https://github.com/giridharreddygoddilla/Vendor-Performance-Analysis) |
+| Keras | 2/24 | 8.3% | [Multimodal-IMDB-Analysis-with-Keras](https://github.com/giridharreddygoddilla/Multimodal-IMDB-Analysis-with-Keras) · [Time-Series-Modelling-Case-Study](https://github.com/giridharreddygoddilla/Time-Series-Modelling-Case-Study) |
 | NLP | 2/24 | 8.3% | [Fake-Job-Posting-Detection-Using-ML-and-NLP](https://github.com/giridharreddygoddilla/Fake-Job-Posting-Detection-Using-ML-and-NLP) · [Multimodal-IMDB-Analysis-with-Keras](https://github.com/giridharreddygoddilla/Multimodal-IMDB-Analysis-with-Keras) |
 | SQLAlchemy | 2/24 | 8.3% | [Cheeky-Basket-E-Commerce-API](https://github.com/giridharreddygoddilla/Cheeky-Basket-E-Commerce-API) · [Customer-Shopping-Behaviour-Analysis](https://github.com/giridharreddygoddilla/Customer-Shopping-Behaviour-Analysis) |
 | TensorFlow | 2/24 | 8.3% | [Multimodal-IMDB-Analysis-with-Keras](https://github.com/giridharreddygoddilla/Multimodal-IMDB-Analysis-with-Keras) · [Time-Series-Modelling-Case-Study](https://github.com/giridharreddygoddilla/Time-Series-Modelling-Case-Study) |
@@ -90,11 +91,11 @@ Each tool counts once per project. Percentages overlap and measure project cover
 | FastAPI | 1/24 | 4.2% | [Cheeky-Basket-E-Commerce-API](https://github.com/giridharreddygoddilla/Cheeky-Basket-E-Commerce-API) |
 | Framer Motion | 1/24 | 4.2% | [giridharreddygoddilla-portfolio-website](https://github.com/giridharreddygoddilla/giridharreddygoddilla-portfolio-website) |
 | HTML | 1/24 | 4.2% | [giridharreddygoddilla-portfolio-website](https://github.com/giridharreddygoddilla/giridharreddygoddilla-portfolio-website) |
-| Keras | 1/24 | 4.2% | [Multimodal-IMDB-Analysis-with-Keras](https://github.com/giridharreddygoddilla/Multimodal-IMDB-Analysis-with-Keras) |
 | Lenis | 1/24 | 4.2% | [giridharreddygoddilla-portfolio-website](https://github.com/giridharreddygoddilla/giridharreddygoddilla-portfolio-website) |
 | LightGBM | 1/24 | 4.2% | [Fake-Job-Posting-Detection-Using-ML-and-NLP](https://github.com/giridharreddygoddilla/Fake-Job-Posting-Detection-Using-ML-and-NLP) |
 | Node.js | 1/24 | 4.2% | [giridharreddygoddilla-portfolio-website](https://github.com/giridharreddygoddilla/giridharreddygoddilla-portfolio-website) |
 | Power Query | 1/24 | 4.2% | [Vendor-Performance-Analysis](https://github.com/giridharreddygoddilla/Vendor-Performance-Analysis) |
+| Psycopg | 1/24 | 4.2% | [Customer-Shopping-Behaviour-Analysis](https://github.com/giridharreddygoddilla/Customer-Shopping-Behaviour-Analysis) |
 | PySpark | 1/24 | 4.2% | [Amazon-Bestsellers-Analysis-with-PySpark](https://github.com/giridharreddygoddilla/Amazon-Bestsellers-Analysis-with-PySpark) |
 | PyTorch | 1/24 | 4.2% | [Generative-Modelling-Case-Study](https://github.com/giridharreddygoddilla/Generative-Modelling-Case-Study) |
 | Pydantic | 1/24 | 4.2% | [Cheeky-Basket-E-Commerce-API](https://github.com/giridharreddygoddilla/Cheeky-Basket-E-Commerce-API) |

@@ -6,7 +6,7 @@
 <rect width="1160" height="656" rx="26" fill="#071a2c"/><rect width="1160" height="656" rx="26" fill="url(#p)"/>
 <g font-family="DejaVu Sans, sans-serif" fill="#f2fbff">
 <text x="40" y="65" font-size="36" font-weight="bold">Technology across my projects</text>
-<text x="1116" y="61" text-anchor="end" font-size="20" fill="#68f7d9">24 projects  •  38 tools &amp; methods</text>
+<text x="1116" y="61" text-anchor="end" font-size="20" fill="#68f7d9">24 projects  •  39 tools &amp; methods</text>
 <path d="M40 98H1120 M580 126V574 M40 590H1120" stroke="#24445e"/>
 <g transform="translate(40,0)"><text y="145" font-weight="bold" font-size="18" letter-spacing="2" fill="#68f7d9">ANALYSIS &amp; DEVELOPMENT</text><g transform="translate(0,190)"><text y="7" font-size="20">Python</text>
 <rect x="190" y="-7" width="219" height="14" rx="7" fill="#19364c"/>
