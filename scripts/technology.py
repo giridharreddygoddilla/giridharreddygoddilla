@@ -1,5 +1,7 @@
 """Scan owned public projects. Never execute downloaded code."""
 import ast
+import io
+import tokenize
 import base64
 import hashlib
 import json
@@ -71,6 +73,18 @@ def imports(code):
     return names
 
 
+def without_comments(source):
+    # Keep SQL inside Python strings, including multiline queries.
+    tokens = []
+    try:
+        for token in tokenize.generate_tokens(io.StringIO(source).readline):
+            if token.type != tokenize.COMMENT:
+                tokens.append(token)
+        return tokenize.untokenize(tokens)
+    except (tokenize.TokenError, SyntaxError):
+        return "\n".join(line for line in source.splitlines() if not line.lstrip().startswith("#"))
+
+
 def analyse(files, read):
     tech, libs = set(), set()
     docs, code = [], []
@@ -107,6 +121,7 @@ def analyse(files, read):
             if "python" in lang.lower() or imports(src):
                 tech.add("Python")
         if ext != "sql":
+            src = without_comments(src)
             libs.update(imports(src))
         code.append(src)
     if not tech:
@@ -125,6 +140,10 @@ def analyse(files, read):
         tech.add("PostgreSQL")
     if "SQL" in tech and "sqlite" in doc:
         tech.add("SQLite")
+    # A workbook can be a raw input to a Python or Power BI project.
+    if "Excel" in tech and tech & {"Python", "Power BI", "SQL", "R", "Tableau"}:
+        if not re.search(r"pivot\s*table|excel (?:dashboard|analysis|formula)|excel.{0,30}\b(vba|slicers)\b", doc):
+            tech.discard("Excel")
     if "Power BI" in tech and re.search(r"\bdax\b", doc):
         tech.add("DAX")
     if tech & {"Power BI", "Excel"} and "power query" in doc:
@@ -132,7 +151,7 @@ def analyse(files, read):
     if tech & {"TensorFlow", "PyTorch", "Keras"} and re.search(r"lstm|dense\(|nn\.|neural network|deep learning|generative adversarial", src + doc):
         tech.add("Deep learning")
     if "Deep learning" in tech or tech & {"XGBoost", "LightGBM", "CatBoost"} or re.search(
-            r"sklearn\.(cluster|linear_model|ensemble|svm|neighbors|tree|naive_bayes)|\b(kmeans|randomforestclassifier|linearregression)\(", src):
+            r"\bpyspark\.ml(?:lib)?\.|from\s+pyspark\s+import\s+ml\b|sklearn\.(cluster|linear_model|ensemble|svm|neighbors|tree|naive_bayes)|\b(kmeans|randomforestclassifier|linearregression)\(", src):
         tech.add("Machine learning")
     if tech & {"NLTK", "spaCy"} or re.search(r"tfidfvectorizer|countvectorizer|textvectorization", src) or (
             "Machine learning" in tech and re.search(r"\bnlp\b|natural language processing", doc)):
@@ -208,12 +227,12 @@ def render(projects, key):
 
 ![Technology usage across {n} public projects](https://raw.githubusercontent.com/{OWNER}/{OWNER}/main/assets/technology-usage.svg?v={key})
 
-**{n} projects** · {len(rows)} tools and methods · Last scan {date} UTC · [Refresh history]({BASE}/{OWNER}/actions/workflows/technology.yml)
+**{n} projects** · {len(rows)} tools and methods · Updated {date} UTC · [Refresh history]({BASE}/{OWNER}/actions/workflows/technology.yml)
 
 <details>
 <summary>See percentages and supporting repositories</summary>
 
-Each tool counts once per project. Percentages overlap and measure project coverage, not skill or code volume. The scan checks default branches of my public, non-fork repositories for recognised project files, excluding this profile. It uses file formats, imports, notebook code, package declarations and selected documentation clues. Detection is approximate.
+Each tool counts once per project. Percentages overlap and measure project coverage, not skill or code volume. The scan checks default branches of my public, non-fork repositories for recognised project files, excluding this profile. It uses file formats, imports, notebook code, package declarations and selected documentation clues. Detection is approximate. [How the scan works]({BASE}/{OWNER}/blob/main/scripts/README.md)
 
 | Technology or method | Projects | Share | Project links |
 | :--- | ---: | ---: | :--- |
@@ -234,15 +253,30 @@ def main():
     if f"?v={key})" in rest and os.getenv("GITHUB_EVENT_NAME") == "schedule":
         print("Public inventory unchanged")
         return
+    cache_path = Path(".github/technology-cache.json")
+    version = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
+    old = {}
+    if cache_path.exists() and os.getenv("GITHUB_EVENT_NAME") == "schedule":
+        cached = json.loads(cache_path.read_text())
+        if cached.get("version") == version:
+            old = cached["repositories"]
+    fresh = {}
     projects = {}
-    for name, (branch, _, size) in sorted(repos.items()):
-        tags = scan(name, branch, size)
+    for name, (branch, pushed, size) in sorted(repos.items()):
+        stamp = [branch, pushed, size]
+        entry = old.get(name, {})
+        tags = (set(entry["tags"]) if entry.get("stamp") == stamp
+                else scan(name, branch, size))
+        fresh[name] = {"stamp": stamp, "tags": sorted(tags)}
         print(name, sorted(tags), flush=True)
         if tags:
             projects[name] = tags
     if inventory() != repos:
         raise RuntimeError("Projects changed during scan. Retry next run.")
     svg, section = render(projects, key)
+    cache_path.parent.mkdir(exist_ok=True)
+    cache_path.write_text(json.dumps({"version": version, "repositories": fresh},
+                                     indent=2, sort_keys=True) + "\n")
     Path("assets/technology-usage.svg").write_text(svg)
     readme.write_text(before + section + (rest.partition(END)[2] or "\n"))
 
