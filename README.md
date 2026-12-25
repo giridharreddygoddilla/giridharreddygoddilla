@@ -5,13 +5,15 @@
 </p>
 
 <p align="center">
+  <a href="https://giridharreddygoddilla.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-087E83?style=for-the-badge"></a>
+  <a href="https://github.com/giridharreddygoddilla/giridharreddygoddilla-portfolio-website/raw/main/public/assets/Giridhar_Reddy_Goddilla_Resume.pdf"><img alt="Download CV (PDF)" src="https://img.shields.io/badge/CV%20%2F%20PDF-173958?style=for-the-badge"></a>
   <a href="https://www.linkedin.com/in/giridharreddygoddilla"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-096981?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:giridharreddygoddilla@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email%20me-15506B?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <a href="https://github.com/giridharreddygoddilla/Customer-Shopping-Behaviour-Analysis/blob/main/sql/customer_behavior_sql_queries.sql"><img alt="SQL samples" src="https://img.shields.io/badge/SQL%20samples-0A716E?style=for-the-badge&logo=postgresql&logoColor=white"></a>
   <a href="#dashboard-gallery"><img alt="Dashboard gallery" src="https://img.shields.io/badge/Dashboard%20gallery-133B58?style=for-the-badge&logo=chartdotjs&logoColor=white"></a>
 </p>
 
-I’m Giridhar. I use SQL, Python and dashboards to explore questions about retail and supply chains. Which suppliers account for most sales? What makes repeat shoppers different? Where should a team look first when demand changes?
+I’m **Giridhar Reddy Goddilla**, a data analyst focused on retail and supply chains. I use SQL, Python and Power BI to study supplier risk, buying patterns and sales performance.
 
 ## ◈ Featured analysis
 
@@ -27,13 +29,15 @@ For a procurement team, I’d start by checking which high-revenue brands have f
 
 ---
 
-**`02` &nbsp; CUSTOMER BEHAVIOUR** · PostgreSQL / Power BI
+**`02` &nbsp; CUSTOMER BEHAVIOUR** · Python / PostgreSQL / Power BI
 
 ### [Are repeat shoppers more likely to subscribe?](https://github.com/giridharreddygoddilla/Customer-Shopping-Behaviour-Analysis)
 
-Across 3,900 purchase records, **27.56%** of customers with more than five previous purchases were subscribers, compared with **22.41%** of other customers. That 5.15 percentage point gap makes repeat shoppers an interesting audience for a subscription offer test. It doesn’t establish whether subscribing leads to more purchases.
+Across 3,900 purchase records, **27.56%** (958 of 3,476) of customers with more than five previous purchases were subscribers, compared with **22.41%** (95 of 424) of other customers. That 5.15 percentage point gap makes repeat shoppers an interesting audience for a subscription offer test. It doesn’t establish whether subscribing leads to more purchases.
 
 [Read the PostgreSQL queries](https://github.com/giridharreddygoddilla/Customer-Shopping-Behaviour-Analysis/blob/main/sql/customer_behavior_sql_queries.sql) · [View the Power BI dashboard](https://github.com/giridharreddygoddilla/Customer-Shopping-Behaviour-Analysis/blob/main/Power%20BI%20Dashboard/dashboard_view.png)
+
+---
 
 ## Dashboard gallery
 
@@ -42,15 +46,21 @@ Across 3,900 purchase records, **27.56%** of customers with more than five previ
 | [![Customer spending, subscriptions and product categories](https://raw.githubusercontent.com/giridharreddygoddilla/Customer-Shopping-Behaviour-Analysis/main/Power%20BI%20Dashboard/dashboard_view.png)](https://github.com/giridharreddygoddilla/Customer-Shopping-Behaviour-Analysis/blob/main/Power%20BI%20Dashboard/dashboard_view.png) | [![Excel summary of loan applications, funding and repayments](https://raw.githubusercontent.com/giridharreddygoddilla/Bank_Loan_Analysis/main/Image/Summary_Dashboard.png)](https://github.com/giridharreddygoddilla/Bank_Loan_Analysis/blob/main/Image/Summary_Dashboard.png) |
 | Clothing and accessories accounted for **76.6%** of recorded revenue. | Debt consolidation accounted for **18,214 of 38,576** applications (47.2%). |
 
+---
+
 ## ◈ More projects
 
 | Business question | Approach and finding |
 | --- | --- |
-| [Which months led retail sales?](https://github.com/giridharreddygoddilla/RetailPulse-Retail-Sales-Customer-Behaviour-Analytics-Using-PostgreSQL) | Cleaned 2,000 transactions to 1,987 usable records and used [PostgreSQL window functions](https://github.com/giridharreddygoddilla/RetailPulse-Retail-Sales-Customer-Behaviour-Analytics-Using-PostgreSQL/blob/main/SQL%20Analysis/retail_sales_analysis.sql) to rank months within each year. |
+| [When was the average sale highest?](https://github.com/giridharreddygoddilla/RetailPulse-Retail-Sales-Customer-Behaviour-Analytics-Using-PostgreSQL) | July 2022 (541.34) and February 2023 (535.53) led their years by average sale. I used [PostgreSQL window functions](https://github.com/giridharreddygoddilla/RetailPulse-Retail-Sales-Customer-Behaviour-Analytics-Using-PostgreSQL/blob/main/SQL%20Analysis/retail_sales_analysis.sql) to rank months across 1,987 complete transactions. |
 | [Which products need investigation?](https://github.com/giridharreddygoddilla/Anomaly-Detection-on-Sales-Transactions) | Grouped products by 52 weeks of sales using K-Means. Flagged **24 products** for review using the top 5% of distances from cluster centres. |
 | [Did deep learning improve oil price forecasts?](https://github.com/giridharreddygoddilla/Time-Series-Modelling-Case-Study) | Compared four models on held-out data. A random walk with drift achieved **49.2% lower RMSE** than LSTM (15.02 vs 29.56). |
 | [How do delivery times vary with ratings?](https://github.com/giridharreddygoddilla/Deliveroo-Metrics-Analysis) | Used Pandas and Seaborn to compare restaurants by rating. Higher-rated restaurants showed faster, more consistent delivery times. |
 | [Do the highest-rated books get the most reviews?](https://github.com/giridharreddygoddilla/Amazon-Bestsellers-Analysis-with-PySpark) | Compared ratings and review counts with PySpark. The highest-rated books weren’t always the most reviewed. |
+
+---
+
+[![Chart refresh status](https://github.com/giridharreddygoddilla/giridharreddygoddilla/actions/workflows/technology.yml/badge.svg)](https://github.com/giridharreddygoddilla/giridharreddygoddilla/actions/workflows/technology.yml)
 
 ## Technology across my projects
 
@@ -107,3 +117,8 @@ Each tool counts once per project. Percentages overlap and measure project cover
 
 </details>
 <!-- end technology -->
+
+---
+
+<p align="center"><strong>Giridhar Reddy Goddilla &nbsp; ✦ &nbsp; Data Analyst</strong><br>
+<a href="https://giridharreddygoddilla.vercel.app/">Portfolio</a> &nbsp; · &nbsp; <a href="https://github.com/giridharreddygoddilla/giridharreddygoddilla-portfolio-website/raw/main/public/assets/Giridhar_Reddy_Goddilla_Resume.pdf">CV (PDF)</a> &nbsp; · &nbsp; <a href="mailto:giridharreddygoddilla@gmail.com">Get in touch</a></p>
