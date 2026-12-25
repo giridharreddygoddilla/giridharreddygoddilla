@@ -1,13 +1,21 @@
-# Giridhar Reddy Goddilla
+<img src="https://raw.githubusercontent.com/giridharreddygoddilla/giridharreddygoddilla/main/assets/profile-wave.svg" width="100%" alt="Giridhar Reddy Goddilla — Data Analyst | SQL, Power BI, Python and Excel">
 
-**Data Analyst · SQL, Power BI & Python**  
-MSc Data Science student at the University of Hertfordshire · Open to UK Data Analyst roles
+<p align="center">
+  <strong>Open to UK Data Analyst roles</strong> &nbsp; ✦ &nbsp; MSc Data Science · University of Hertfordshire
+</p>
 
-I study how customers shop, where businesses depend on a few suppliers, and which sales patterns deserve a closer look. I use SQL and Python to investigate those questions and build dashboards in Power BI and Excel to share the findings.
+<p align="center">
+  <a href="https://www.linkedin.com/in/giridharreddygoddilla"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-096981?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:giridharreddygoddilla@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email%20me-15506B?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://github.com/giridharreddygoddilla/Customer-Shopping-Behaviour-Analysis/blob/main/sql/customer_behavior_sql_queries.sql"><img alt="SQL samples" src="https://img.shields.io/badge/SQL%20samples-0A716E?style=for-the-badge&logo=postgresql&logoColor=white"></a>
+  <a href="#dashboard-gallery"><img alt="Dashboard gallery" src="https://img.shields.io/badge/Dashboard%20gallery-133B58?style=for-the-badge&logo=chartdotjs&logoColor=white"></a>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/giridharreddygoddilla) · [Email me](mailto:giridharreddygoddilla@gmail.com) · [SQL samples](https://github.com/giridharreddygoddilla/Customer-Shopping-Behaviour-Analysis/blob/main/sql/customer_behavior_sql_queries.sql) · [Dashboard gallery](#dashboard-gallery)
+I’m Giridhar. I use SQL, Python and dashboards to explore questions about retail and supply chains. Which suppliers account for most sales? What makes repeat shoppers different? Where should a team look first when demand changes?
 
-## Featured analysis
+## ◈ Featured analysis
+
+**`01` &nbsp; VENDOR PERFORMANCE** · Python / SQLite / Power BI
 
 ### [How concentrated are sales across suppliers?](https://github.com/giridharreddygoddilla/Vendor-Performance-Analysis)
 
@@ -16,6 +24,10 @@ I study how customers shop, where businesses depend on a few suppliers, and whic
 For a procurement team, I’d start by checking which high-revenue brands have few alternative suppliers. Revenue concentration alone can’t tell us how easily a supplier could be replaced.
 
 [![Power BI dashboard comparing vendor sales, purchasing and inventory](https://raw.githubusercontent.com/giridharreddygoddilla/Vendor-Performance-Analysis/main/images/Vendor%20performance%20analytics%20dashboard.png)](https://github.com/giridharreddygoddilla/Vendor-Performance-Analysis)
+
+---
+
+**`02` &nbsp; CUSTOMER BEHAVIOUR** · PostgreSQL / Power BI
 
 ### [Are repeat shoppers more likely to subscribe?](https://github.com/giridharreddygoddilla/Customer-Shopping-Behaviour-Analysis)
 
@@ -30,7 +42,7 @@ Across 3,900 purchase records, **27.56%** of customers with more than five previ
 | [![Customer spending, subscriptions and product categories](https://raw.githubusercontent.com/giridharreddygoddilla/Customer-Shopping-Behaviour-Analysis/main/Power%20BI%20Dashboard/dashboard_view.png)](https://github.com/giridharreddygoddilla/Customer-Shopping-Behaviour-Analysis/blob/main/Power%20BI%20Dashboard/dashboard_view.png) | [![Excel summary of loan applications, funding and repayments](https://raw.githubusercontent.com/giridharreddygoddilla/Bank_Loan_Analysis/main/Image/Summary_Dashboard.png)](https://github.com/giridharreddygoddilla/Bank_Loan_Analysis/blob/main/Image/Summary_Dashboard.png) |
 | Clothing and accessories accounted for **76.6%** of recorded revenue. | Debt consolidation accounted for **18,214 of 38,576** applications (47.2%). |
 
-## More projects
+## ◈ More projects
 
 | Business question | Approach and finding |
 | --- | --- |
