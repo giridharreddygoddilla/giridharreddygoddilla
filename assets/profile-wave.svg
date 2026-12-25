@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="title">
+<title id="title">Giridhar Reddy Goddilla — Data Analyst • SQL, Power BI and Python</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#061126"/><stop offset=".6" stop-color="#08243a"/><stop offset="1" stop-color="#073d48"/></linearGradient>
+<linearGradient id="wave"><stop stop-color="#468cff"/><stop offset=".6" stop-color="#30e5ed"/><stop offset=".84" stop-color="#79ffda"/><stop offset="1" stop-color="#60aaff"/></linearGradient>
+<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.2" fill="#8cf9ff" opacity=".17"/></pattern>
+<clipPath id="edge"><rect width="1200" height="360" rx="26"/></clipPath>
+<clipPath id="type"><rect x="61" y="179" width="620" height="62"><animate attributeName="width" values="0;620;620;0" keyTimes="0;.36;.91;1" dur="9s" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+<g clip-path="url(#edge)">
+<rect width="1200" height="360" fill="url(#bg)"/><rect width="1200" height="360" fill="url(#grid)"/>
+<g fill="none" stroke="url(#wave)" stroke-width="1.45">
+<path d="M-5 306 C300 200 510 460 790 236 S1030 -40 1220 127" opacity="0.87"/>
+<path d="M-5 309 C300 206 510 456 790 239 S1030 -33 1220 131" opacity="0.79"/>
+<path d="M-5 312 C300 212 510 452 790 242 S1030 -26 1220 135" opacity="0.60"/>
+<path d="M-5 315 C300 218 510 448 790 245 S1030 -19 1220 139" opacity="0.40"/>
+<path d="M-5 318 C300 224 510 444 790 248 S1030 -12 1220 143" opacity="0.28"/>
+<path d="M-5 321 C300 230 510 440 790 251 S1030 -5 1220 147" opacity="0.24"/>
+<path d="M-5 324 C300 236 510 436 790 254 S1030 2 1220 151" opacity="0.24"/>
+<path d="M-5 327 C300 242 510 432 790 257 S1030 9 1220 155" opacity="0.24"/>
+<path d="M-5 330 C300 248 510 428 790 260 S1030 16 1220 159" opacity="0.28"/>
+<path d="M-5 333 C300 254 510 424 790 263 S1030 23 1220 163" opacity="0.39"/>
+<path d="M-5 336 C300 260 510 420 790 266 S1030 30 1220 167" opacity="0.58"/>
+<path d="M-5 339 C300 266 510 416 790 269 S1030 37 1220 171" opacity="0.78"/>
+<path d="M-5 342 C300 272 510 412 790 272 S1030 44 1220 175" opacity="0.87"/>
+<path d="M-5 345 C300 278 510 408 790 275 S1030 51 1220 179" opacity="0.80"/>
+<path d="M-5 348 C300 284 510 404 790 278 S1030 58 1220 183" opacity="0.61"/>
+<path d="M-5 351 C300 290 510 400 790 281 S1030 65 1220 187" opacity="0.41"/>
+<path d="M-5 354 C300 296 510 396 790 284 S1030 72 1220 191" opacity="0.29"/>
+<path d="M-5 357 C300 302 510 392 790 287 S1030 79 1220 195" opacity="0.24"/>
+<path d="M-5 360 C300 308 510 388 790 290 S1030 86 1220 199" opacity="0.24"/>
+<path d="M-5 363 C300 314 510 384 790 293 S1030 93 1220 203" opacity="0.24"/>
+<path d="M-5 366 C300 320 510 380 790 296 S1030 100 1220 207" opacity="0.27"/>
+<path d="M-5 369 C300 326 510 376 790 299 S1030 107 1220 211" opacity="0.37"/>
+<path d="M-5 372 C300 332 510 372 790 302 S1030 114 1220 215" opacity="0.56"/>
+<path d="M-5 375 C300 338 510 368 790 305 S1030 121 1220 219" opacity="0.76"/>
+<path d="M-5 378 C300 344 510 364 790 308 S1030 128 1220 223" opacity="0.87"/>
+<path d="M-5 381 C300 350 510 360 790 311 S1030 135 1220 227" opacity="0.81"/>
+<path d="M-5 384 C300 356 510 356 790 314 S1030 142 1220 231" opacity="0.63"/>
+<path d="M-5 387 C300 362 510 352 790 317 S1030 149 1220 235" opacity="0.43"/>
+<path d="M-5 390 C300 368 510 348 790 320 S1030 156 1220 239" opacity="0.29"/>
+<path d="M-5 393 C300 374 510 344 790 323 S1030 163 1220 243" opacity="0.25"/>
+<path d="M-5 396 C300 380 510 340 790 326 S1030 170 1220 247" opacity="0.24"/>
+<path d="M-5 399 C300 386 510 336 790 329 S1030 177 1220 251" opacity="0.24"/>
+<path d="M-5 402 C300 392 510 332 790 332 S1030 184 1220 255" opacity="0.27"/>
+<path d="M-5 405 C300 398 510 328 790 335 S1030 191 1220 259" opacity="0.36"/>
+<path d="M-5 408 C300 404 510 324 790 338 S1030 198 1220 263" opacity="0.54"/>
+<path d="M-5 411 C300 410 510 320 790 341 S1030 205 1220 267" opacity="0.75"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -14;0 0" dur="7s" repeatCount="indefinite"/>
+</g>
+<g font-family="DejaVu Sans Mono,monospace" fill="#74ffe1" font-size="19" letter-spacing="3">
+<circle cx="73" cy="72" r="6" fill="#69ffcc"/><circle cx="73" cy="72" r="12" fill="none" stroke="#69ffcc"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
+<text x="100" y="79">DATA ANALYST</text>
+<text x="60" y="158" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="62" letter-spacing="-2.6" fill="#f4fcff">Giridhar Reddy Goddilla</text>
+<text x="64" y="218" clip-path="url(#type)" fill="#a1daff" font-size="26" letter-spacing="1">SQL  /  Power BI  /  Python  /  Excel</text>
+</g></g></svg>
