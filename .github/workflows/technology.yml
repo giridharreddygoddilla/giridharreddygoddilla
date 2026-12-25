@@ -15,15 +15,16 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
+      - name: Test detection and publication
+        run: python3 -m unittest discover -s scripts -v
       - name: Scan public projects
         env:
           GH_TOKEN: ${{ github.token }}
-        run: |
-          if test -f scripts/technology.py; then python3 scripts/technology.py; fi
+        run: python3 scripts/technology.py
       - name: Publish changes
         run: |
-          git add README.md assets/technology-usage.svg
+          git add README.md assets/technology-usage.svg .github/technology-cache.json
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
