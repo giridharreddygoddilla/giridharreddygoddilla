@@ -1,0 +1,408 @@
+{
+  "repositories": {
+    "Amazon-Bestsellers-Analysis-with-PySpark": {
+      "stamp": [
+        "main",
+        "2026-04-14T20:08:32Z",
+        24
+      ],
+      "tags": [
+        "Jupyter",
+        "PySpark",
+        "Python"
+      ]
+    },
+    "Anomaly-Detection-on-Sales-Transactions": {
+      "stamp": [
+        "main",
+        "2026-11-03T23:59:03Z",
+        481
+      ],
+      "tags": [
+        "Jupyter",
+        "Machine learning",
+        "Matplotlib",
+        "NumPy",
+        "Pandas",
+        "Python",
+        "SciPy",
+        "Seaborn",
+        "scikit-learn"
+      ]
+    },
+    "Bank_Loan_Analysis": {
+      "stamp": [
+        "main",
+        "2026-10-21T23:21:48Z",
+        12478
+      ],
+      "tags": [
+        "Excel"
+      ]
+    },
+    "Business-Performance-Revenue-Dashboard": {
+      "stamp": [
+        "main",
+        "2026-04-25T22:57:22Z",
+        0
+      ],
+      "tags": []
+    },
+    "Cheeky-Basket-E-Commerce-API": {
+      "stamp": [
+        "main",
+        "2026-12-04T03:01:01Z",
+        5
+      ],
+      "tags": [
+        "FastAPI",
+        "PostgreSQL",
+        "Psycopg",
+        "Pydantic",
+        "Python",
+        "SQL",
+        "SQLAlchemy"
+      ]
+    },
+    "Clustering_and_Fitting_Student_Performance_Analysis": {
+      "stamp": [
+        "main",
+        "2026-04-10T19:27:51Z",
+        881
+      ],
+      "tags": [
+        "Jupyter",
+        "Machine learning",
+        "Matplotlib",
+        "NumPy",
+        "Pandas",
+        "Python",
+        "Seaborn",
+        "scikit-learn"
+      ]
+    },
+    "Customer-Shopping-Behaviour-Analysis": {
+      "stamp": [
+        "main",
+        "2026-12-25T02:21:44Z",
+        20280
+      ],
+      "tags": [
+        "DAX",
+        "Jupyter",
+        "Pandas",
+        "PostgreSQL",
+        "Power BI",
+        "Psycopg",
+        "Python",
+        "SQL",
+        "SQLAlchemy"
+      ]
+    },
+    "Deliveroo-Metrics-Analysis": {
+      "stamp": [
+        "main",
+        "2026-11-04T23:53:33Z",
+        1957
+      ],
+      "tags": [
+        "Matplotlib",
+        "NumPy",
+        "Pandas",
+        "Python",
+        "Seaborn"
+      ]
+    },
+    "End-To-End-Machine-Learning-Project": {
+      "stamp": [
+        "main",
+        "2025-11-19T00:37:13Z",
+        2058
+      ],
+      "tags": [
+        "CatBoost",
+        "Jupyter",
+        "Machine learning",
+        "Matplotlib",
+        "NumPy",
+        "Pandas",
+        "Python",
+        "Seaborn",
+        "XGBoost",
+        "scikit-learn"
+      ]
+    },
+    "Enterprise-Financial-Analytics": {
+      "stamp": [
+        "main",
+        "2026-12-19T23:38:32Z",
+        1015
+      ],
+      "tags": [
+        "PostgreSQL",
+        "Python",
+        "SQL",
+        "SQLite"
+      ]
+    },
+    "Fake-Job-Posting-Detection-Using-ML-and-NLP": {
+      "stamp": [
+        "main",
+        "2026-04-20T21:11:07Z",
+        36137
+      ],
+      "tags": [
+        "Jupyter",
+        "LightGBM",
+        "Machine learning",
+        "Matplotlib",
+        "NLP",
+        "NumPy",
+        "Pandas",
+        "Python",
+        "Seaborn",
+        "XGBoost",
+        "scikit-learn"
+      ]
+    },
+    "Generative-Modelling-Case-Study": {
+      "stamp": [
+        "main",
+        "2026-04-23T14:28:06Z",
+        18324
+      ],
+      "tags": [
+        "Deep learning",
+        "Jupyter",
+        "Machine learning",
+        "Matplotlib",
+        "NumPy",
+        "Pandas",
+        "PyTorch",
+        "Python",
+        "scikit-learn"
+      ]
+    },
+    "Library-Management-Analysis-Using-PostgreSQL": {
+      "stamp": [
+        "main",
+        "2026-12-10T16:31:33Z",
+        12
+      ],
+      "tags": [
+        "PostgreSQL",
+        "SQL"
+      ]
+    },
+    "Marketing-Analytics-Customer-Funnel-Analysis": {
+      "stamp": [
+        "main",
+        "2026-04-25T23:04:04Z",
+        0
+      ],
+      "tags": []
+    },
+    "Multimodal-IMDB-Analysis-with-Keras": {
+      "stamp": [
+        "main",
+        "2026-04-14T20:35:43Z",
+        186415
+      ],
+      "tags": [
+        "Deep learning",
+        "Jupyter",
+        "Keras",
+        "Machine learning",
+        "Matplotlib",
+        "NLP",
+        "NumPy",
+        "Pandas",
+        "Python",
+        "TensorFlow",
+        "scikit-learn"
+      ]
+    },
+    "NewYork-Uber-Data-Analysis": {
+      "stamp": [
+        "main",
+        "2026-10-29T20:51:42Z",
+        22238
+      ],
+      "tags": [
+        "DAX",
+        "Power BI"
+      ]
+    },
+    "Product-User-Behaviour-Analytics": {
+      "stamp": [
+        "main",
+        "2026-04-27T22:34:50Z",
+        0
+      ],
+      "tags": []
+    },
+    "RetailPulse-Retail-Sales-Customer-Behaviour-Analytics-Using-PostgreSQL": {
+      "stamp": [
+        "main",
+        "2026-12-25T02:18:33Z",
+        36
+      ],
+      "tags": [
+        "PostgreSQL",
+        "SQL"
+      ]
+    },
+    "Road_Accident_Analysis": {
+      "stamp": [
+        "main",
+        "2026-10-18T19:02:44Z",
+        93775
+      ],
+      "tags": [
+        "Excel"
+      ]
+    },
+    "Sales-Data-Analysis": {
+      "stamp": [
+        "main",
+        "2026-10-15T17:14:40Z",
+        742
+      ],
+      "tags": [
+        "Jupyter",
+        "Matplotlib",
+        "NumPy",
+        "Pandas",
+        "Python",
+        "SciPy"
+      ]
+    },
+    "SmartDelivery360-Online-Orders-Delivery-Delay-Analysis": {
+      "stamp": [
+        "main",
+        "2026-10-25T19:18:13Z",
+        2
+      ],
+      "tags": []
+    },
+    "Swiggy_Data_Analysis": {
+      "stamp": [
+        "main",
+        "2026-10-24T19:16:16Z",
+        67301
+      ],
+      "tags": [
+        "Excel"
+      ]
+    },
+    "Time-Series-Modelling-Case-Study": {
+      "stamp": [
+        "main",
+        "2026-03-12T13:45:32Z",
+        7918
+      ],
+      "tags": [
+        "Deep learning",
+        "Jupyter",
+        "Keras",
+        "Machine learning",
+        "Matplotlib",
+        "NumPy",
+        "Pandas",
+        "Python",
+        "Seaborn",
+        "TensorFlow",
+        "scikit-learn",
+        "statsmodels"
+      ]
+    },
+    "University-Database-Design-and-Implementation-Using-SQLite": {
+      "stamp": [
+        "main",
+        "2026-04-12T22:59:44Z",
+        1610
+      ],
+      "tags": [
+        "Python",
+        "SQL",
+        "SQLite"
+      ]
+    },
+    "Used-Car-Price-Analysis-": {
+      "stamp": [
+        "main",
+        "2026-10-15T17:19:28Z",
+        667
+      ],
+      "tags": [
+        "Jupyter",
+        "Machine learning",
+        "Matplotlib",
+        "NumPy",
+        "Pandas",
+        "Python",
+        "SciPy",
+        "Seaborn",
+        "scikit-learn"
+      ]
+    },
+    "Vendor-Performance-Analysis": {
+      "stamp": [
+        "main",
+        "2026-12-25T02:19:47Z",
+        8246
+      ],
+      "tags": [
+        "DAX",
+        "Jupyter",
+        "Matplotlib",
+        "NumPy",
+        "Pandas",
+        "Power BI",
+        "Power Query",
+        "Python",
+        "SQL",
+        "SQLite",
+        "SciPy",
+        "Seaborn"
+      ]
+    },
+    "Wine-Data-Analysis": {
+      "stamp": [
+        "main",
+        "2025-03-27T15:05:04Z",
+        844
+      ],
+      "tags": [
+        "Jupyter",
+        "Machine learning",
+        "Matplotlib",
+        "NumPy",
+        "Pandas",
+        "Python",
+        "Seaborn",
+        "scikit-learn"
+      ]
+    },
+    "giridharreddygoddilla-portfolio-website": {
+      "stamp": [
+        "main",
+        "2026-12-22T03:42:54Z",
+        4058
+      ],
+      "tags": [
+        "CSS",
+        "Framer Motion",
+        "HTML",
+        "Lenis",
+        "Node.js",
+        "React",
+        "SQL",
+        "Tailwind CSS",
+        "TypeScript",
+        "Vite"
+      ]
+    }
+  },
+  "version": "478a1bdd4a3b30bafb88a5ca46de68ad0da5966953f4eefbdbbe3ae935da5a60"
+}

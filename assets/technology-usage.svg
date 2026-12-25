@@ -38,10 +38,10 @@
 <text x="502" y="7" text-anchor="end" font-size="20" font-weight="bold">33.3%</text></g><g transform="translate(0,241)"><text y="7" font-size="20">PostgreSQL</text>
 <rect x="190" y="-7" width="219" height="14" rx="7" fill="#19364c"/>
 <rect x="190" y="-7" width="45.625" height="14" rx="7" fill="url(#g1)"/>
-<text x="502" y="7" text-anchor="end" font-size="20" font-weight="bold">20.8%</text></g><g transform="translate(0,292)"><text y="7" font-size="20">Excel</text>
+<text x="502" y="7" text-anchor="end" font-size="20" font-weight="bold">20.8%</text></g><g transform="translate(0,292)"><text y="7" font-size="20">DAX</text>
 <rect x="190" y="-7" width="219" height="14" rx="7" fill="#19364c"/>
-<rect x="190" y="-7" width="36.500" height="14" rx="7" fill="url(#g1)"/>
-<text x="502" y="7" text-anchor="end" font-size="20" font-weight="bold">16.7%</text></g><g transform="translate(0,343)"><text y="7" font-size="20">DAX</text>
+<rect x="190" y="-7" width="27.375" height="14" rx="7" fill="url(#g1)"/>
+<text x="502" y="7" text-anchor="end" font-size="20" font-weight="bold">12.5%</text></g><g transform="translate(0,343)"><text y="7" font-size="20">Excel</text>
 <rect x="190" y="-7" width="219" height="14" rx="7" fill="#19364c"/>
 <rect x="190" y="-7" width="27.375" height="14" rx="7" fill="url(#g1)"/>
 <text x="502" y="7" text-anchor="end" font-size="20" font-weight="bold">12.5%</text></g><g transform="translate(0,394)"><text y="7" font-size="20">Power BI</text>
