@@ -116,7 +116,11 @@ def analyse(files, read):
     doc = "\n".join(line for line in doc.splitlines() if not re.search(r"planned|optional alternative|future work", line))
     if re.search(r"\bselect\b[^;]{1,500}\bfrom\b|\bcreate\s+table\b", src):
         tech.add("SQL")
-    if "Psycopg" in tech or "postgresql://" in src or ("SQL" in tech and "postgresql" in doc):
+    if "TensorFlow" in tech and re.search(r"\b(?:tensorflow|tf)\.keras\b|from\s+tensorflow\s+import\s+keras\b", src):
+        tech.add("Keras")
+    if re.search(r"postgresql\+psycopg2?://", src):
+        tech.add("Psycopg")
+    if "Psycopg" in tech or re.search(r"postgres(?:ql)?(?:\+[\w]+)?://", src) or ("SQL" in tech and "postgresql" in doc):
         tech.add("PostgreSQL")
     if "SQL" in tech and "sqlite" in doc:
         tech.add("SQLite")
