@@ -119,7 +119,7 @@ def analyse(files, read):
         tech.add("SQL")
     if "TensorFlow" in tech and re.search(r"\b(?:tensorflow|tf)\.keras\b|from\s+tensorflow\s+import\s+keras\b", src):
         tech.add("Keras")
-    if re.search(r"postgresql\+psycopg2?://", src):
+    if re.search(r"postgresql\+psycopg2?\b", src):
         tech.add("Psycopg")
     if "Psycopg" in tech or re.search(r"postgres(?:ql)?(?:\+[\w]+)?://", src) or ("SQL" in tech and "postgresql" in doc):
         tech.add("PostgreSQL")
