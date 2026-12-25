@@ -1,5 +1,6 @@
 """Scan owned public projects. Never execute downloaded code."""
 import ast
+import base64
 import hashlib
 import json
 import os
@@ -33,11 +34,11 @@ def fetch(path):
     url = path if raw else "https://api.github.com/" + path
     for attempt in range(3):
         try:
-            with urlopen(Request(url, headers=headers), timeout=40) as resp:
+            with urlopen(Request(url, headers=headers), timeout=12 if raw else 40) as resp:
                 data = resp.read()
                 return data.decode("utf-8-sig", "replace") if raw else json.loads(data)
         except (OSError, ValueError) as err:
-            if attempt == 2 or isinstance(err, HTTPError) and err.code in (404, 409):
+            if raw or attempt == 2 or isinstance(err, HTTPError) and err.code in (404, 409):
                 raise
             time.sleep(3 ** attempt)
 
@@ -148,8 +149,18 @@ def scan(name, branch, size):
         raise
     if tree["truncated"]:
         raise RuntimeError("Incomplete tree: " + name)
-    files = [f["path"] for f in tree["tree"] if f["type"] == "blob" and f.get("size") and f["mode"] != "120000"]
-    return analyse(files, lambda p: fetch(f"https://raw.githubusercontent.com/{OWNER}/{name}/{quote(branch)}/{quote(p)}"))
+    files = {f["path"]: f["sha"] for f in tree["tree"] if f["type"] == "blob" and f.get("size") and f["mode"] != "120000"}
+
+    def read(path):
+        try:
+            return fetch(f"https://raw.githubusercontent.com/{OWNER}/{name}/{quote(branch)}/{quote(path)}")
+        except OSError:
+            blob = fetch(f"repos/{OWNER}/{name}/git/blobs/{files[path]}")
+            if blob.get("encoding") != "base64":
+                raise ValueError("Missing blob data")
+            return base64.b64decode(blob["content"]).decode("utf-8-sig", "replace")
+
+    return analyse(files, read)
 
 HEADER = '''<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="656" viewBox="0 0 1160 656" role="img" aria-labelledby="t">
 <title id="t">Technology use across {n} public projects</title>
