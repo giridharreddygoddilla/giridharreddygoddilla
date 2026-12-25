@@ -1,113 +1,41 @@
-<!-- ============================================================ HOW TO USE 1. Create a repo named exactly: giridharreddygoddilla (public) 2. Add this file as README.md 3. Search for "TODO" and replace every placeholder with real numbers ============================================================ --> <div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Giridhar%20Reddy%20Goddilla&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20%7C%20SQL%20%C2%B7%20Power%20BI%20%C2%B7%20Python&descSize=18&descAlignY=60" width="100%" alt="header"/> <a href="https://github.com/giridharreddygoddilla"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&lines=I+turn+messy+data+into+decisions;SQL+%E2%80%A2+Power+BI+%E2%80%A2+Python+%E2%80%A2+Machine+Learning;MSc+Data+Science+%7C+University+of+Hertfordshire;Open+to+Data+Analyst+roles+in+the+UK" alt="typing intro"/> </a> <br/>
+# Giridhar Reddy Goddilla
 
-**`Data Analyst | SQL, Power BI & Python | Data Science & Machine Learning`**
+**Data Analyst · SQL, Power BI & Python**  
+MSc Data Science student at the University of Hertfordshire · Open to UK Data Analyst roles
 
-I'm a **Data Analyst and MSc Data Science student based in the UK**, focused on analysing data to uncover trends, build dashboards, and support data-driven business decisions.
-I focus on delivering insights that improve decision-making, optimise performance, and drive measurable business outcomes.
+I study how customers shop, where businesses depend on a few suppliers, and which sales patterns deserve a closer look. I use SQL and Python to investigate those questions and build dashboards in Power BI and Excel to share the findings.
 
-Alongside analytics, I have experience in **Machine Learning, Deep Learning, and statistical modelling**, enabling me to contribute to predictive and advanced analytical solutions.
+[LinkedIn](https://www.linkedin.com/in/giridharreddygoddilla) · [Email me](mailto:giridharreddygoddilla@gmail.com) · [SQL samples](https://github.com/giridharreddygoddilla/Customer-Shopping-Behaviour-Analysis/blob/main/sql/customer_behavior_sql_queries.sql) · [Dashboard gallery](#dashboard-gallery)
 
-<p align="left">
-   <a href="https://github.com/giridharreddygoddilla?tab=followers">
-      <img alt="followers" title="Follow me on GitHub" src="https://custom-icon-badges.demolab.com/github/followers/giridharreddygoddilla?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=person-add&label=Follow&logoColor=white"/></a>
-   <a href="https://github.com/giridharreddygoddilla?tab=repositories&sort=stargazers">
-      <img alt="stars" title="Total stars on GitHub" src="https://custom-icon-badges.demolab.com/github/stars/giridharreddygoddilla?color=55960c&style=for-the-badge&labelColor=488207&logo=star"/></a>
-   <a href="https://www.linkedin.com/in/giridharreddygoddilla">
-      <img alt="linkedin" title="Connect on LinkedIn" src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-   <a href="mailto:giridharreddygoddilla@gmail.com">
-      <img alt="email" title="Email me" src="https://custom-icon-badges.demolab.com/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
+## Featured analysis
 
----
-</div>
+### [How concentrated are sales across suppliers?](https://github.com/giridharreddygoddilla/Vendor-Performance-Analysis)
 
-### 🚀 About Me
+**The top 10 vendor groups accounted for 64.99% of sales revenue.** I combined 15.6 million records from six datasets into 11,550 vendor–brand pairs using Python and SQLite. I grouped vendors by name to measure concentration, then used Power BI to compare sales, purchasing and inventory.
 
-* 🎓 MSc Data Science @ University of Hertfordshire (UK)
-* 📊 Strong in **Data Analysis, EDA, and Dashboarding**
-* 💡 Focused on solving **real-world business problems with data**
-* 📈 Experience in **retail analytics, KPI tracking, and insights generation**
-* 🎯 Goal: **Data Analyst → Data Scientist**
+For a procurement team, I’d start by checking which high-revenue brands have few alternative suppliers. Revenue concentration alone can’t tell us how easily a supplier could be replaced.
 
----
+[![Power BI dashboard comparing vendor sales, purchasing and inventory](https://raw.githubusercontent.com/giridharreddygoddilla/Vendor-Performance-Analysis/main/images/Vendor%20performance%20analytics%20dashboard.png)](https://github.com/giridharreddygoddilla/Vendor-Performance-Analysis)
 
-### 🧰 Languages and Tools
+### [Are repeat shoppers more likely to subscribe?](https://github.com/giridharreddygoddilla/Customer-Shopping-Behaviour-Analysis)
 
-![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge\&logo=python\&logoColor=white)
-![SQL](https://img.shields.io/badge/sql-%2300C7B7.svg?style=for-the-badge\&logo=postgresql\&logoColor=white)
-![Excel](https://img.shields.io/badge/excel-%23217346.svg?style=for-the-badge\&logo=microsoft-excel\&logoColor=white)
-![Power BI](https://img.shields.io/badge/powerbi-%23F2C811.svg?style=for-the-badge\&logo=powerbi\&logoColor=black)
-![Tableau](https://img.shields.io/badge/tableau-%23E97627.svg?style=for-the-badge\&logo=tableau\&logoColor=white)
+Across 3,900 purchase records, **27.56%** of customers with more than five previous purchases were subscribers, compared with **22.41%** of other customers. That 5.15 percentage point gap makes repeat shoppers an interesting audience for a subscription offer test. It doesn’t establish whether subscribing leads to more purchases.
 
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge\&logo=pandas\&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge\&logo=numpy\&logoColor=white)
+[Read the PostgreSQL queries](https://github.com/giridharreddygoddilla/Customer-Shopping-Behaviour-Analysis/blob/main/sql/customer_behavior_sql_queries.sql) · [View the Power BI dashboard](https://github.com/giridharreddygoddilla/Customer-Shopping-Behaviour-Analysis/blob/main/Power%20BI%20Dashboard/dashboard_view.png)
 
-![Web Scraping](https://img.shields.io/badge/Web%20Scraping-FF6F00?style=for-the-badge)
-![APIs](https://img.shields.io/badge/APIs-0A66C2?style=for-the-badge)
+## Dashboard gallery
 
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge\&logo=scikit-learn\&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/tensorflow-%23FF6F00.svg?style=for-the-badge\&logo=tensorflow\&logoColor=white)
-![Keras](https://img.shields.io/badge/keras-%23D00000.svg?style=for-the-badge\&logo=keras\&logoColor=white)
+| [Customer shopping behaviour · Power BI](https://github.com/giridharreddygoddilla/Customer-Shopping-Behaviour-Analysis) | [Bank loan applications · Excel](https://github.com/giridharreddygoddilla/Bank_Loan_Analysis) |
+| --- | --- |
+| [![Customer spending, subscriptions and product categories](https://raw.githubusercontent.com/giridharreddygoddilla/Customer-Shopping-Behaviour-Analysis/main/Power%20BI%20Dashboard/dashboard_view.png)](https://github.com/giridharreddygoddilla/Customer-Shopping-Behaviour-Analysis/blob/main/Power%20BI%20Dashboard/dashboard_view.png) | [![Excel summary of loan applications, funding and repayments](https://raw.githubusercontent.com/giridharreddygoddilla/Bank_Loan_Analysis/main/Image/Summary_Dashboard.png)](https://github.com/giridharreddygoddilla/Bank_Loan_Analysis/blob/main/Image/Summary_Dashboard.png) |
+| Clothing and accessories accounted for **76.6%** of recorded revenue. | Debt consolidation accounted for **18,214 of 38,576** applications (47.2%). |
 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge\&logo=git\&logoColor=white)
+## More projects
 
----
-
-### 📊 Data Analytics & Data Science Expertise
-
-![Data Analysis](https://img.shields.io/badge/Data%20Analysis-102230?style=for-the-badge)
-![EDA](https://img.shields.io/badge/Exploratory%20Data%20Analysis-455A64?style=for-the-badge)
-![Dashboarding](https://img.shields.io/badge/Dashboarding-3949AB?style=for-the-badge)
-![Business Analytics](https://img.shields.io/badge/Business%20Insights-2E7D32?style=for-the-badge)
-
-![SQL Analytics](https://img.shields.io/badge/SQL%20Analysis-0A66C2?style=for-the-badge)
-![Data Cleaning](https://img.shields.io/badge/Data%20Cleaning-6A1B9A?style=for-the-badge)
-![Data Visualisation](https://img.shields.io/badge/Data%20Visualisation-00897B?style=for-the-badge)
-
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-5D4037?style=for-the-badge)
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-6A1B9A?style=for-the-badge)
-![Neural Networks](https://img.shields.io/badge/Neural%20Networks-8E24AA?style=for-the-badge)
-![NLP](https://img.shields.io/badge/NLP-00897B?style=for-the-badge)
-![Time Series](https://img.shields.io/badge/Time%20Series%20Forecasting-455A64?style=for-the-badge)
-
----
-
-### 📂 What I Deliver
-
-* 📊 Business dashboards and KPI tracking solutions
-* 📈 Data analysis to uncover trends and support decisions
-* 🧹 Cleaned and structured datasets ready for analytics
-* 🔍 Actionable insights that support strategic and operational decision-making
-* 🤖 Machine learning models for prediction and pattern detection
-
----
-
-### 📌 Featured Work
-
-* 🚴 [Deliveroo Metrics Analysis](https://github.com/giridharreddygoddilla/Deliveroo-Metrics-Analysis) → Analysed KPIs to improve operational performance
-* 🛒 [Amazon Bestsellers Analysis](https://github.com/giridharreddygoddilla/Amazon-Bestsellers-Analysis-with-PySpark) → Identified product trends and category performance using big data techniques
-* 📈 [Oil Price Forecasting](https://github.com/giridharreddygoddilla/Time-Series-Modelling-Case-Study) → Built predictive models using ARIMA & LSTM
-* 🔍 [Sales Anomaly Detection](https://github.com/giridharreddygoddilla/Clustering_Based_Anomaly_Detection_on_Sales_Data) → Applied clustering to detect unusual patterns
-
----
-
-### 📈 GitHub Contributions
- 
- <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=giridharreddygoddilla&show_icons=true&theme=tokyonight&hide_border=true" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=giridharreddygoddilla&layout=compact&theme=tokyonight&hide_border=true" height="150"/>
-</p>
-
----
-
-### 🎯 Current Focus
-
-* 🔎 Actively seeking **Data Analyst roles in the UK**
-* 📊 Building real-world projects focused on **business insights and KPI analysis**
-* 📚 Strengthening **SQL, Power BI, and data storytelling skills**
-
----
-
-### ⚡ Philosophy
-
-> You can force data to confess anything… but real analysts don’t torture data — they understand it, respect it, and reveal the truth within.
+| Business question | Approach and finding |
+| --- | --- |
+| [Which months led retail sales?](https://github.com/giridharreddygoddilla/RetailPulse-Retail-Sales-Customer-Behaviour-Analytics-Using-PostgreSQL) | Cleaned 2,000 transactions to 1,987 usable records and used [PostgreSQL window functions](https://github.com/giridharreddygoddilla/RetailPulse-Retail-Sales-Customer-Behaviour-Analytics-Using-PostgreSQL/blob/main/SQL%20Analysis/retail_sales_analysis.sql) to rank months within each year. |
+| [Which products need investigation?](https://github.com/giridharreddygoddilla/Anomaly-Detection-on-Sales-Transactions) | Grouped products by 52 weeks of sales using K-Means. Flagged **24 products** for review using the top 5% of distances from cluster centres. |
+| [Did deep learning improve oil price forecasts?](https://github.com/giridharreddygoddilla/Time-Series-Modelling-Case-Study) | Compared four models on held-out data. A random walk with drift achieved **49.2% lower RMSE** than LSTM (15.02 vs 29.56). |
+| [How do delivery times vary with ratings?](https://github.com/giridharreddygoddilla/Deliveroo-Metrics-Analysis) | Used Pandas and Seaborn to compare restaurants by rating. Higher-rated restaurants showed faster, more consistent delivery times. |
+| [Do the highest-rated books get the most reviews?](https://github.com/giridharreddygoddilla/Amazon-Bestsellers-Analysis-with-PySpark) | Compared ratings and review counts with PySpark. The highest-rated books weren’t always the most reviewed. |
